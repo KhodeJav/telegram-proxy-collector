@@ -2,43 +2,43 @@
   "channels": {
     "-1001091853463": {
       "id": 1091853463,
-      "last_checked_at": "2026-12-26T16:36:35.982668+00:00",
+      "last_checked_at": "2026-12-26T20:28:36.846159+00:00",
       "last_message_id": 35695,
       "title": "Proxy MTProto | پروکسی",
       "username": "TelMTProto"
     },
     "-1001222575463": {
       "id": 1222575463,
-      "last_checked_at": "2026-12-26T16:36:34.588972+00:00",
-      "last_message_id": 17535,
+      "last_checked_at": "2026-12-26T20:28:36.542743+00:00",
+      "last_message_id": 17537,
       "title": "دارک پروکسی | Proxy mtproto",
       "username": null
     },
     "-1001255505817": {
       "id": 1255505817,
-      "last_checked_at": "2026-12-26T16:36:32.934191+00:00",
-      "last_message_id": 10394,
+      "last_checked_at": "2026-12-26T20:28:34.782639+00:00",
+      "last_message_id": 10403,
       "title": "MTProto Proxy | پروکسی",
       "username": null
     },
     "-1001393561803": {
       "id": 1393561803,
-      "last_checked_at": "2026-12-26T16:36:33.208421+00:00",
+      "last_checked_at": "2026-12-26T20:28:35.104942+00:00",
       "last_message_id": 11685,
       "title": "𝗧𝗲𝗹𝗣𝗝 | پروکسی‌ و‌ ویتوری رایگان",
       "username": null
     },
     "-1001985660752": {
       "id": 1985660752,
-      "last_checked_at": "2026-12-26T16:36:29.820615+00:00",
-      "last_message_id": 83557,
+      "last_checked_at": "2026-12-26T20:28:31.559216+00:00",
+      "last_message_id": 83584,
       "title": "خبر 18+ | اخبار فوری جنگ",
       "username": null
     },
     "-1002199302258": {
       "id": 2199302258,
-      "last_checked_at": "2026-12-26T16:36:31.482161+00:00",
-      "last_message_id": 39404,
+      "last_checked_at": "2026-12-26T20:28:33.309232+00:00",
+      "last_message_id": 39417,
       "title": "ProxyMars | پروکسی",
       "username": null
     },
@@ -51,7 +51,7 @@
     },
     "-1002547984235": {
       "id": 2547984235,
-      "last_checked_at": "2026-12-26T16:36:30.087127+00:00",
+      "last_checked_at": "2026-12-26T20:28:31.860350+00:00",
       "last_message_id": 6463,
       "title": "Mtproto Collector | Proxy",
       "username": "MtprotoCollector"
@@ -72,10 +72,10 @@
     }
   },
   "meta": {
-    "active_proxies": 42,
-    "expired_proxies": 54,
-    "last_run_at": "2026-12-26T16:36:35.983620+00:00",
-    "new_proxies": 3,
+    "active_proxies": 43,
+    "expired_proxies": 0,
+    "last_run_at": "2026-12-26T20:28:36.846872+00:00",
+    "new_proxies": 1,
     "retention_hours": 12,
     "successful_channels": 7,
     "total_channels": 7
@@ -106,6 +106,15 @@
         "channel": "-1002547984235",
         "message_date": "2026-12-26T09:20:22+00:00",
         "message_id": 6462
+      }
+    },
+    "0aad1adc36771924fe510b000dc759d29c6c67ddab48c5674fe260413317b4e1": {
+      "first_seen": "2026-12-26T20:28:32.343476+00:00",
+      "proxy": "tg://proxy?server=157.180.32.102&port=8880&secret=ee4c7313b5b0e82e331ea8211c2744070b31313073306530653030653065306530773077307730773065307730773030653077307730303030306530653065302e6972",
+      "source": {
+        "channel": "-1002199302258",
+        "message_date": "2026-12-26T19:23:00+00:00",
+        "message_id": 39412
       }
     },
     "0da9b632b23582d2f78a10834bf115fca6ae39330f94c0fc368ef766d73a93fe": {
