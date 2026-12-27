@@ -2,43 +2,43 @@
   "channels": {
     "-1001091853463": {
       "id": 1091853463,
-      "last_checked_at": "2026-12-27T17:28:57.570046+00:00",
-      "last_message_id": 35696,
+      "last_checked_at": "2026-12-27T21:33:49.401270+00:00",
+      "last_message_id": 35699,
       "title": "Proxy MTProto | پروکسی",
       "username": "TelMTProto"
     },
     "-1001222575463": {
       "id": 1222575463,
-      "last_checked_at": "2026-12-27T17:28:57.361490+00:00",
-      "last_message_id": 17544,
+      "last_checked_at": "2026-12-27T21:33:47.799014+00:00",
+      "last_message_id": 17553,
       "title": "دارک پروکسی | Proxy mtproto",
       "username": null
     },
     "-1001255505817": {
       "id": 1255505817,
-      "last_checked_at": "2026-12-27T17:28:55.805500+00:00",
-      "last_message_id": 10424,
+      "last_checked_at": "2026-12-27T21:33:44.707143+00:00",
+      "last_message_id": 10434,
       "title": "MTProto Proxy | پروکسی",
       "username": null
     },
     "-1001393561803": {
       "id": 1393561803,
-      "last_checked_at": "2026-12-27T17:28:56.037092+00:00",
-      "last_message_id": 11687,
+      "last_checked_at": "2026-12-27T21:33:46.255488+00:00",
+      "last_message_id": 11691,
       "title": "𝗧𝗲𝗹𝗣𝗝 | پروکسی‌ و‌ ویتوری رایگان",
       "username": null
     },
     "-1001985660752": {
       "id": 1985660752,
-      "last_checked_at": "2026-12-27T17:28:51.750770+00:00",
-      "last_message_id": 83706,
+      "last_checked_at": "2026-12-27T21:33:40.994228+00:00",
+      "last_message_id": 83736,
       "title": "خبر 18+ | اخبار فوری جنگ",
       "username": null
     },
     "-1002199302258": {
       "id": 2199302258,
-      "last_checked_at": "2026-12-27T17:28:54.419857+00:00",
-      "last_message_id": 39434,
+      "last_checked_at": "2026-12-27T21:33:42.918298+00:00",
+      "last_message_id": 39446,
       "title": "ProxyMars | پروکسی",
       "username": null
     },
@@ -51,7 +51,7 @@
     },
     "-1002547984235": {
       "id": 2547984235,
-      "last_checked_at": "2026-12-27T17:28:53.075434+00:00",
+      "last_checked_at": "2026-12-27T21:33:41.355076+00:00",
       "last_message_id": 6469,
       "title": "Mtproto Collector | Proxy",
       "username": "MtprotoCollector"
@@ -72,10 +72,10 @@
     }
   },
   "meta": {
-    "active_proxies": 60,
-    "expired_proxies": 41,
-    "last_run_at": "2026-12-27T17:28:57.571215+00:00",
-    "new_proxies": 13,
+    "active_proxies": 66,
+    "expired_proxies": 0,
+    "last_run_at": "2026-12-27T21:33:49.402013+00:00",
+    "new_proxies": 6,
     "retention_hours": 12,
     "successful_channels": 7,
     "total_channels": 7
@@ -153,6 +153,15 @@
         "message_id": 6467
       }
     },
+    "22b7afbbdec240d725ef5ea046297222b4d0dcb74adab4417189d3c171315bcc": {
+      "first_seen": "2026-12-27T21:33:48.395720+00:00",
+      "proxy": "https://t.me/proxy?server=178.105.210.70&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "source": {
+        "channel": "-1001091853463",
+        "message_date": "2026-12-27T18:30:01+00:00",
+        "message_id": 35698
+      }
+    },
     "245677cbd55cfdbf8d4979897594b07b9776cbce728a14e25456609fef779282": {
       "first_seen": "2026-12-27T11:27:35.398128+00:00",
       "proxy": "https://t.me/proxy?server=baran.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
@@ -225,6 +234,15 @@
         "message_id": 6468
       }
     },
+    "42a1e00e30de597d685acd7481e02fbafa0d635cc7960fc64234508c52a72775": {
+      "first_seen": "2026-12-27T21:33:43.738385+00:00",
+      "proxy": "tg://proxy?server=5.222.247.234&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "source": {
+        "channel": "-1001255505817",
+        "message_date": "2026-12-27T21:12:01+00:00",
+        "message_id": 10434
+      }
+    },
     "4378c68e0e8a8eb9733dd0fce74c436bf08f44a9e7996c9af40e4bf840a26f25": {
       "first_seen": "2026-12-27T11:27:32.524292+00:00",
       "proxy": "tg://proxy?server=138.199.197.42&port=8443&secret=dd104462821249bd7ac519130220c25d09",
@@ -241,6 +259,15 @@
         "channel": "-1001255505817",
         "message_date": "2026-12-27T15:34:44+00:00",
         "message_id": 10424
+      }
+    },
+    "4d68766ade24656d4c5d6c7d37bbeaec49fb97c5410e6da632fe9f8178d9d672": {
+      "first_seen": "2026-12-27T21:33:48.395725+00:00",
+      "proxy": "https://t.me/proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "source": {
+        "channel": "-1001091853463",
+        "message_date": "2026-12-27T18:30:01+00:00",
+        "message_id": 35698
       }
     },
     "513c93a0f55ed5ae7369ec05883daea7f98cb010912462ae038971f652e68b0c": {
@@ -378,6 +405,15 @@
         "message_id": 39430
       }
     },
+    "99bf130f2c1f1254286f896b50d924e2dce401cc4cd2eef1f5a1734e09e32529": {
+      "first_seen": "2026-12-27T21:33:40.127286+00:00",
+      "proxy": "https://t.me/proxy?server=wolverhampton.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "source": {
+        "channel": "-1001985660752",
+        "message_date": "2026-12-27T17:42:45+00:00",
+        "message_id": 83707
+      }
+    },
     "9b87b7ca6fdb4e7c2ab38d654ac6ff7ab8905779637b074299aaacac682fce20": {
       "first_seen": "2026-12-27T17:28:54.863637+00:00",
       "proxy": "https://t.me/proxy?server=soh5.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
@@ -448,6 +484,15 @@
         "channel": "-1001393561803",
         "message_date": "2026-12-27T08:42:04+00:00",
         "message_id": 11686
+      }
+    },
+    "b5b01a0e77764ad9429c31fab0e8094a47c0bff77e9f78e66648167df8e39915": {
+      "first_seen": "2026-12-27T21:33:48.395659+00:00",
+      "proxy": "https://t.me/proxy?server=45.94.31.240&port=443&secret=eerighjjvxrfgrmcimjdcq",
+      "source": {
+        "channel": "-1001091853463",
+        "message_date": "2026-12-27T17:30:01+00:00",
+        "message_id": 35697
       }
     },
     "bb5921376ae0135cf6eee84dafcb26faabd281b777f9663319eda0c27d0c5e2a": {
@@ -610,6 +655,15 @@
         "channel": "-1001255505817",
         "message_date": "2026-12-27T15:34:44+00:00",
         "message_id": 10424
+      }
+    },
+    "fc63300371657aac5982a6d8073ec617f4337a30e05750eb5123961222d0c34e": {
+      "first_seen": "2026-12-27T21:33:48.395679+00:00",
+      "proxy": "https://t.me/proxy?server=45.94.31.200&port=443&secret=eerighjjvxrfgrmcimjdcq",
+      "source": {
+        "channel": "-1001091853463",
+        "message_date": "2026-12-27T17:30:01+00:00",
+        "message_id": 35697
       }
     },
     "fd4bd19d7a4ac0c3c30226c67272fa8ed29d81ec30b6051860cb053a5ec69af6": {
